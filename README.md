@@ -1,9 +1,9 @@
 > [!NOTE]
-> ⚠️ **This package is no longer needed.** The original author [David Philip](https://github.com/pdphilip) has returned and the package is back under active maintenance. Please use the official package instead:
+> ⚠️ **This package is no longer needed.** The original author [David Philip](https://github.com/pdphilip) has returned and the package is back under active maintenance on GitLab. Please use the official package instead:
 >
 > - **Package**: `composer require pdphilip/elasticsearch`
 > - **Documentation**: [elasticsearch.pdphilip.com](https://elasticsearch.pdphilip.com/)
-> - **Repository**: [`pdphilip/laravel-elasticsearch`](https://github.com/pdphilip/laravel-elasticsearch)
+> - **Repository**: [`pdphilip/laravel-elasticsearch`](https://gitlab.com/pdphilip/laravel-elasticsearch)
 >
 > This repository was created as a temporary mirror when the original returned a 404. It will be archived shortly.
 
